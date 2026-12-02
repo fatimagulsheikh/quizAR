@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 
 import TestScreen from "./components/TestScreen";
@@ -15,9 +16,7 @@ function App() {
   const CORRECT_PASSWORD = "1122";
 
   const [isLoggedIn, setIsLoggedIn] = useState(false);
-
   const [password, setPassword] = useState("");
-
   const [passwordError, setPasswordError] = useState("");
 
   /* =========================
@@ -30,21 +29,16 @@ function App() {
     questions.slice(60, 98),
   ];
 
+  const TOTAL_QUESTIONS = questions.length;
+
   /* =========================
      STATES
   ========================= */
 
-  // 1 = first 30
-  // 2 = second 30
-  // 3 = last 30
   const [testNumber, setTestNumber] = useState(1);
-
   const [currentQuestion, setCurrentQuestion] = useState(0);
-
   const [selectedAnswers, setSelectedAnswers] = useState({});
-
   const [answerError, setAnswerError] = useState("");
-
   const [showResult, setShowResult] = useState(false);
 
   /* =========================
@@ -57,11 +51,11 @@ function App() {
       setPasswordError("");
       setPassword("");
 
-      // Login ke baad direct first quiz
       setTestNumber(1);
       setCurrentQuestion(0);
       setShowResult(false);
       setAnswerError("");
+      setSelectedAnswers({});
     } else {
       setPasswordError(
         "Incorrect password. Please try again."
@@ -83,27 +77,25 @@ function App() {
      CURRENT TEST
   ========================= */
 
-  const currentTest =
-    tests[testNumber - 1] || [];
+  const currentTest = tests[testNumber - 1] || [];
 
   /* =========================
      CURRENT QUESTION
   ========================= */
 
   const question =
-    currentTest.length > 0 &&
-    currentTest[currentQuestion]
-      ? currentTest[currentQuestion]
-      : null;
+    currentTest[currentQuestion] || null;
 
   /* =========================
      GLOBAL QUESTION NUMBER
   ========================= */
 
+  const previousQuestionsCount = tests
+    .slice(0, testNumber - 1)
+    .reduce((total, test) => total + test.length, 0);
+
   const globalQuestionNumber =
-    (testNumber - 1) * 30 +
-    currentQuestion +
-    1;
+    previousQuestionsCount + currentQuestion + 1;
 
   /* =========================
      SELECT ANSWER
@@ -115,7 +107,6 @@ function App() {
       [globalQuestionNumber]: answer,
     }));
 
-    // Answer select hone par error remove
     setAnswerError("");
   };
 
@@ -127,36 +118,19 @@ function App() {
     const currentAnswer =
       selectedAnswers[globalQuestionNumber];
 
-    // Answer select nahi kiya
     if (!currentAnswer) {
       setAnswerError(
         "Please select an answer before continuing."
       );
-
       return;
     }
 
-    // Error remove
     setAnswerError("");
 
-    /* =========================
-       NEXT QUESTION
-    ========================= */
-
-    if (
-      currentQuestion <
-      currentTest.length - 1
-    ) {
-      setCurrentQuestion(
-        (previous) => previous + 1
-      );
-
+    if (currentQuestion < currentTest.length - 1) {
+      setCurrentQuestion((previous) => previous + 1);
       return;
     }
-
-    /* =========================
-       30 QUESTIONS COMPLETED
-    ========================= */
 
     setShowResult(true);
   };
@@ -167,10 +141,7 @@ function App() {
 
   const handlePrevious = () => {
     if (currentQuestion > 0) {
-      setCurrentQuestion(
-        (previous) => previous - 1
-      );
-
+      setCurrentQuestion((previous) => previous - 1);
       setAnswerError("");
     }
   };
@@ -180,14 +151,9 @@ function App() {
   ========================= */
 
   const handleQuestionChange = (index) => {
-    if (
-      index >= 0 &&
-      index < currentTest.length
-    ) {
+    if (index >= 0 && index < currentTest.length) {
       setCurrentQuestion(index);
-
       setShowResult(false);
-
       setAnswerError("");
     }
   };
@@ -200,14 +166,11 @@ function App() {
     let score = 0;
 
     currentTest.forEach((item, index) => {
-      const number =
-        (testNumber - 1) * 30 +
-        index +
-        1;
+      const questionNumber =
+        previousQuestionsCount + index + 1;
 
       if (
-        selectedAnswers[number] ===
-        item.answer
+        selectedAnswers[questionNumber] === item.answer
       ) {
         score++;
       }
@@ -224,12 +187,10 @@ function App() {
     let totalScore = 0;
 
     questions.forEach((item, index) => {
-      const questionNumber =
-        index + 1;
+      const questionNumber = index + 1;
 
       if (
-        selectedAnswers[questionNumber] ===
-        item.answer
+        selectedAnswers[questionNumber] === item.answer
       ) {
         totalScore++;
       }
@@ -244,35 +205,21 @@ function App() {
 
   const handleReview = () => {
     setCurrentQuestion(0);
-
     setShowResult(false);
-
     setAnswerError("");
   };
 
   /* =========================
      ANOTHER QUIZ
-     30 → 30 → 30
   ========================= */
 
   const handleAnotherQuiz = () => {
-    // Test 1 → Test 2
-    if (testNumber < 3) {
-      setTestNumber(
-        (previous) => previous + 1
-      );
-
+    if (testNumber < tests.length) {
+      setTestNumber((previous) => previous + 1);
       setCurrentQuestion(0);
-
       setShowResult(false);
-
       setAnswerError("");
-
-      return;
     }
-
-    // Test 3 ke baad kuch nahi
-    // Final result already show hoga
   };
 
   /* =========================
@@ -281,13 +228,9 @@ function App() {
 
   const handleStartAgain = () => {
     setTestNumber(1);
-
     setCurrentQuestion(0);
-
     setSelectedAnswers({});
-
     setShowResult(false);
-
     setAnswerError("");
   };
 
@@ -298,16 +241,13 @@ function App() {
   if (!isLoggedIn) {
     return (
       <main className="password-page">
-
         <div className="password-card">
 
           <div className="password-icon">
             🔒
           </div>
 
-          <h1>
-            Enter Password
-          </h1>
+          <h1>Enter Password</h1>
 
           <p>
             Please enter the password to
@@ -315,23 +255,16 @@ function App() {
           </p>
 
           <div className="password-input-wrapper">
-
             <input
               type="password"
               value={password}
               placeholder="Enter password"
               onChange={(event) => {
-                setPassword(
-                  event.target.value
-                );
-
+                setPassword(event.target.value);
                 setPasswordError("");
               }}
-              onKeyDown={
-                handlePasswordKeyDown
-              }
+              onKeyDown={handlePasswordKeyDown}
             />
-
           </div>
 
           {passwordError && (
@@ -348,7 +281,6 @@ function App() {
           </button>
 
         </div>
-
       </main>
     );
   }
@@ -362,32 +294,20 @@ function App() {
 
       {!showResult ? (
 
-        /* =========================
-           QUIZ SCREEN
-        ========================= */
-
         <TestScreen
           testNumber={testNumber}
           currentTest={currentTest}
           currentQuestion={currentQuestion}
           question={question}
           selectedAnswers={selectedAnswers}
-          onSelectAnswer={
-            handleSelectAnswer
-          }
-          onQuestionChange={
-            handleQuestionChange
-          }
-          onPrevious={
-            handlePrevious
-          }
-          onNext={
-            handleNext
-          }
+          onSelectAnswer={handleSelectAnswer}
+          onQuestionChange={handleQuestionChange}
+          onPrevious={handlePrevious}
+          onNext={handleNext}
           answerError={answerError}
         />
 
-      ) : testNumber < 3 ? (
+      ) : testNumber < tests.length ? (
 
         /* =========================
            QUIZ 1 / QUIZ 2 RESULT
@@ -398,20 +318,16 @@ function App() {
           <header className="test-header">
 
             <div className="header-left">
-
               <h1>QUIZ</h1>
 
               <span className="test-badge">
                 Quiz {testNumber}
               </span>
-
             </div>
 
             <div className="header-right">
-
-              {testNumber * 30}
-              {" "} / 90
-
+              {previousQuestionsCount + currentTest.length}
+              {" "} / {TOTAL_QUESTIONS}
             </div>
 
           </header>
@@ -420,12 +336,8 @@ function App() {
             testNumber={testNumber}
             score={calculateScore()}
             currentTest={currentTest}
-            selectedAnswers={
-              selectedAnswers
-            }
-            onNextTest={
-              handleAnotherQuiz
-            }
+            selectedAnswers={selectedAnswers}
+            onNextTest={handleAnotherQuiz}
             onReview={handleReview}
           />
 
@@ -442,17 +354,15 @@ function App() {
           <header className="test-header">
 
             <div className="header-left">
-
               <h1>QUIZ</h1>
 
               <span className="test-badge">
                 Completed
               </span>
-
             </div>
 
             <div className="header-right">
-              90 / 90
+              {TOTAL_QUESTIONS} / {TOTAL_QUESTIONS}
             </div>
 
           </header>
@@ -470,79 +380,56 @@ function App() {
               </h2>
 
               <p className="result-subtitle">
-                You completed all 90 questions.
+                You completed all {TOTAL_QUESTIONS} questions.
               </p>
 
               <div className="result-score">
-
                 {calculateFinalScore()}
 
                 <span>
-                  {" "} / 90
+                  {" "} / {TOTAL_QUESTIONS}
                 </span>
-
               </div>
 
               <div className="result-details">
 
                 <div className="result-item">
-
-                  <span>
-                    Correct Answers
-                  </span>
+                  <span>Correct Answers</span>
 
                   <strong>
                     {calculateFinalScore()}
                   </strong>
-
                 </div>
 
                 <div className="result-item">
-
-                  <span>
-                    Wrong Answers
-                  </span>
+                  <span>Wrong Answers</span>
 
                   <strong>
-                    {90 -
-                      calculateFinalScore()}
+                    {TOTAL_QUESTIONS - calculateFinalScore()}
                   </strong>
-
                 </div>
 
                 <div className="result-item">
-
-                  <span>
-                    Percentage
-                  </span>
+                  <span>Percentage</span>
 
                   <strong>
-
                     {Math.round(
                       (calculateFinalScore() /
-                        90) *
-                        100
+                        TOTAL_QUESTIONS) * 100
                     )}
-
                     %
-
                   </strong>
-
                 </div>
 
               </div>
 
               <div className="result-buttons">
-
                 <button
                   className="next-test-button"
-                  onClick={
-                    handleStartAgain
-                  }
+                  onClick={handleStartAgain}
                 >
                   Start Again
                 </button>
-
               </div>
 
             </div>
@@ -555,132 +442,100 @@ function App() {
 
               <div className="answers-review-header">
 
-                <h2>
-                  All Questions Review
-                </h2>
+                <h2>All Questions Review</h2>
 
                 <p>
-                  Review your answers from all 90 questions.
+                  Review your answers from all {TOTAL_QUESTIONS} questions.
                 </p>
 
               </div>
 
-              {questions.map(
-                (item, index) => {
+              {questions.map((item, index) => {
 
-                  const questionNumber =
-                    index + 1;
+                const questionNumber = index + 1;
 
-                  const userAnswer =
-                    selectedAnswers[
-                      questionNumber
-                    ];
+                const userAnswer =
+                  selectedAnswers[questionNumber];
 
-                  const correctAnswer =
-                    item.answer;
+                const correctAnswer = item.answer;
 
-                  const isCorrect =
-                    userAnswer ===
-                    correctAnswer;
+                const isCorrect =
+                  userAnswer === correctAnswer;
 
-                  return (
-                    <div
-                      className={`review-question ${
-                        isCorrect
-                          ? "review-correct"
-                          : "review-wrong"
-                      }`}
-                      key={
-                        questionNumber
-                      }
-                    >
+                return (
+                  <div
+                    className={`review-question ${
+                      isCorrect
+                        ? "review-correct"
+                        : "review-wrong"
+                    }`}
+                    key={questionNumber}
+                  >
 
-                      <div className="review-question-header">
+                    <div className="review-question-header">
 
-                        <div className="review-question-number">
-
-                          Question{" "}
-                          {questionNumber}
-
-                        </div>
-
-                        <div
-                          className={`review-status ${
-                            isCorrect
-                              ? "status-correct"
-                              : "status-wrong"
-                          }`}
-                        >
-
-                          {isCorrect
-                            ? "✓ Correct"
-                            : "✕ Wrong"}
-
-                        </div>
-
+                      <div className="review-question-number">
+                        Question {questionNumber}
                       </div>
 
-                      <div className="review-question-text">
-
-                        {item.question}
-
-                      </div>
-
-                      {item.image && (
-                        <div className="review-question-image">
-
-                          <img
-                            src={
-                              item.image
-                            }
-                            alt={`Question ${questionNumber}`}
-                          />
-
-                        </div>
-                      )}
-
-                      <div className="review-answers">
-
-                        <div
-                          className={`review-answer ${
-                            userAnswer ===
-                            correctAnswer
-                              ? "answer-correct"
-                              : userAnswer
-                                ? "answer-wrong"
-                                : ""
-                          }`}
-                        >
-
-                          <span>
-                            Your Answer
-                          </span>
-
-                          <strong>
-                            {userAnswer ||
-                              "Not Answered"}
-                          </strong>
-
-                        </div>
-
-                        <div className="review-answer correct-answer">
-
-                          <span>
-                            Correct Answer
-                          </span>
-
-                          <strong>
-                            {correctAnswer}
-                          </strong>
-
-                        </div>
-
+                      <div
+                        className={`review-status ${
+                          isCorrect
+                            ? "status-correct"
+                            : "status-wrong"
+                        }`}
+                      >
+                        {isCorrect
+                          ? "✓ Correct"
+                          : "✕ Wrong"}
                       </div>
 
                     </div>
-                  );
-                }
-              )}
+
+                    <div className="review-question-text">
+                      {item.question}
+                    </div>
+
+                    {item.image && (
+                      <div className="review-question-image">
+                        <img
+                          src={item.image}
+                          alt={`Question ${questionNumber}`}
+                        />
+                      </div>
+                    )}
+
+                    <div className="review-answers">
+
+                      <div
+                        className={`review-answer ${
+                          isCorrect
+                            ? "answer-correct"
+                            : userAnswer
+                              ? "answer-wrong"
+                              : ""
+                        }`}
+                      >
+                        <span>Your Answer</span>
+
+                        <strong>
+                          {userAnswer || "Not Answered"}
+                        </strong>
+                      </div>
+
+                      <div className="review-answer correct-answer">
+                        <span>Correct Answer</span>
+
+                        <strong>
+                          {correctAnswer}
+                        </strong>
+                      </div>
+
+                    </div>
+
+                  </div>
+                );
+              })}
 
             </div>
 
