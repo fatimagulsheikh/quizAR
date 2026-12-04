@@ -1361,7 +1361,7 @@ const questions = [
       "Sim, posso.",
       "Não, a ultrapassagem pela direita é proibida.",
     ],
-    answer: "Não, a ultrapassagem pela direita é proibida.",
+    answer: "Sim, posso.",
   },
 
   {
@@ -1412,11 +1412,11 @@ const questions = [
     question: "O sinal de perigo indica:",
      image: "/images/ex44.jpg",
     options: [
-      "Congestão rodoviária",
+      "Congestionamento",
       "Obstáculos ocasionais na via pública",
       "Via obstruída"
     ],
-    answer: "Obstáculos ocasionais na via pública",
+    answer: "Congestionamento",
   },
 
   {
@@ -1449,7 +1449,7 @@ const questions = [
       "O outro condutor, porque chegou primeiro ao estreitamento da via.",
       "O outro condutor, porque vem a descida."
     ],
-    answer: "O outro condutor, porque vem a descida.",
+    answer: "Eu.",
   },
 
   {
@@ -1605,7 +1605,7 @@ const questions = [
       "A distância até às localidades descritas no sinal.",
       "A distância até à saída mais próxima."
     ],
-    answer: "A distância até às localidades descritas no sinal.",
+    answer: "A distância até à saída mais próxima.",
   },
 
   
@@ -1653,7 +1653,7 @@ const questions = [
       "Entroncamento com via sem prioridade.",
       "Entroncamento com via com prioridade."
     ],
-    answer: "Proximidade de uma curva perigosa à esquerda.",
+    answer: "Entroncamento com via sem prioridade.",
   },
 
   
@@ -1677,7 +1677,7 @@ const questions = [
       "Devo ultrapassar o outro condutor pela direita, porque tenho espaço livre.",
       "Devo utilizar os sinais sonoros, para que o outro condutor se aperceba da minha presença e aumente a velocidade."
     ],
-    answer: "Devo aguardar que o outro condutor termine a manobra, porque não posso ultrapassar pela direita.",
+    answer: "Devo ultrapassar o outro condutor pela direita, porque tenho espaço livre.",
   },
 
   {
@@ -1936,6 +1936,60 @@ const questions = [
       "Circular a mais de 50 Km/h."
     ],
     answer: "Moderar a velocidade.",
+  },
+
+  {
+    question: "Imobilizei o meu automóvel porque sou obrigado a ceder a passagem ao carro eléctrico. Procedi correctamente?",
+    image: "/images/ex71.jpg",
+    options: [
+      "Não.",
+      "Sim.",
+    ],
+    answer: "Sim.",
+  },
+
+  {
+    question: "Qual a indicação que este sinal vertical dá aos condutores?",
+    image: "/images/ex72.jpg",
+    options: [
+      "Proibição de transitar com as luzes de cruzamento acesas.",
+      "Obrigação de transitar com as luzes de estrada acesas.",
+      "Fim da obrigação de transitar com as luzes de cruzamento acesas.   ",
+    ],
+    answer: "Fim da obrigação de transitar com as luzes de cruzamento acesas.   ",
+  },
+
+  {
+    question: "Estes sinais indicam:",
+    image: "/images/ex73.jpg",
+    options: [
+      "Uma curva muito apertada à esquerda, que exige do condutor particular atenção.",
+      "O início de uma via reservada a automóveis e motociclos.",
+      "Uma curva muito apertada à direita, que exige do condutor particular atenção.",
+    ],
+    answer: "Uma curva muito apertada à esquerda, que exige do condutor particular atenção.",
+  },
+
+  {
+    question: "Na realização da manobra de ultrapassagem a um velocípede o condutor:",
+    image: "/images/ex74.jpg",
+    options: [
+      "Deve guardar uma distância lateral mínima de 1,5 m e abrandar a velocidade.",
+      "Não necessita de ter qualquer precaução.",
+      "Deve guardar uma distância lateral mínima de 2,5 metros.",
+    ],
+    answer: "Deve guardar uma distância lateral mínima de 1,5 m e abrandar a velocidade.",
+  },
+
+  {
+    question: "Qual deve ser a ordem de passagem nesta situação?",
+    image: "/images/ex34.jpg",
+    options: [
+      "O meu veículo e o automóvel ligeiro em simultâneo, seguidos do motociclo e do velocípede em simultâneo.",
+      "O meu veículo em primeiro lugar seguido do motociclo e em último lugar o automóvel ligeiro.",
+      "O velocípede e o automóvel ligeiro em simultâneo, seguidos do motociclo e do meu veiculo em simultâneo.",
+    ],
+    answer: "O meu veículo e o automóvel ligeiro em simultâneo, seguidos do motociclo e do velocípede em simultâneo.",
   },
    
 

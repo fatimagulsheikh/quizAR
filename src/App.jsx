@@ -26,19 +26,20 @@ function App() {
 
   const QUESTIONS_PER_TEST = 30;
 
-  const tests = [];
-
-  for (
-    let i = 0;
-    i < questions.length;
-    i += QUESTIONS_PER_TEST
-  ) {
-    tests.push(
-      questions.slice(i, i + QUESTIONS_PER_TEST)
-    );
-  }
-
+  // Automatically create quizzes of 30 questions each.
+  // For 182 questions, this creates 7 quizzes:
+  // Quiz 1-6: 30 questions each, Quiz 7: 2 questions.
   const TOTAL_QUESTIONS = questions.length;
+
+  const tests = Array.from(
+    { length: Math.ceil(TOTAL_QUESTIONS / QUESTIONS_PER_TEST) },
+    (_, index) =>
+      questions.slice(
+        index * QUESTIONS_PER_TEST,
+        (index + 1) * QUESTIONS_PER_TEST
+      )
+  );
+
   const TOTAL_TESTS = tests.length;
 
   /* =========================
