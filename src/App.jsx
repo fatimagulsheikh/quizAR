@@ -21,15 +21,25 @@ function App() {
 
   /* =========================
      DIVIDE QUESTIONS
+     30 QUESTIONS PER QUIZ
   ========================= */
 
-  const tests = [
-    questions.slice(0, 30),
-    questions.slice(30, 60),
-    questions.slice(60, 98),
-  ];
+  const QUESTIONS_PER_TEST = 30;
+
+  const tests = [];
+
+  for (
+    let i = 0;
+    i < questions.length;
+    i += QUESTIONS_PER_TEST
+  ) {
+    tests.push(
+      questions.slice(i, i + QUESTIONS_PER_TEST)
+    );
+  }
 
   const TOTAL_QUESTIONS = questions.length;
+  const TOTAL_TESTS = tests.length;
 
   /* =========================
      STATES
@@ -214,7 +224,7 @@ function App() {
   ========================= */
 
   const handleAnotherQuiz = () => {
-    if (testNumber < tests.length) {
+    if (testNumber < TOTAL_TESTS) {
       setTestNumber((previous) => previous + 1);
       setCurrentQuestion(0);
       setShowResult(false);
@@ -307,10 +317,10 @@ function App() {
           answerError={answerError}
         />
 
-      ) : testNumber < tests.length ? (
+      ) : testNumber < TOTAL_TESTS ? (
 
         /* =========================
-           QUIZ 1 / QUIZ 2 RESULT
+           QUIZ RESULT
         ========================= */
 
         <div className="test-container">

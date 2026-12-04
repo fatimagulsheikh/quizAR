@@ -10,7 +10,7 @@ export default function TestHeader({ testNumber, questionNumber }) {
       </div>
 
       <div className="header-right">
-        Questão {questionNumber} / 98
+        Questão {questionNumber} / 177
       </div>
     </header>
   );

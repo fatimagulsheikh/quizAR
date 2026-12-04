@@ -291,7 +291,7 @@ const questions = [
 
 
   {
-    question: "Quem é responsável pela fiscalização do cumprimento das normas no serviço TVDE?",
+    question: "Quem é responsável pela fiscalização do cumprimento das as no serviço TVDE?",
     options: [
       "GNR e IMT",
       "GNR e PSP",
@@ -813,14 +813,14 @@ const questions = [
 
   
   {
-    question: "- O exame primårio da vitima consiste na:",
+    question: "- O exame primårio da vitima consiste:",
     options: [
-      "Observaqäo do diåmetro das pupilas, da coloraqäo, temperatura e grau de humidade da pele",
-      "Verificaqäo em primeiro lugar da existéncia de ventilaqäo.",
-      "Avaliaqäo em primeiro lugar da existéncia de pulsaq.äo.",
-      "Avaliaqäo em primeiro lugar do estado de consciéncia da vitima",
+      "Na observaqäo do diåmetro das pupilas, da coloraqäo, temperatura e grau de humidade da pele",
+      "Na verificaqäo em primeiro lugar da existéncia de ventilaqäo.",
+      "Na avaliaqäo em primeiro lugar da existéncia de pulsaq.äo.",
+      "Na avaliaqäo em primeiro lugar do estado de consciéncia da vitima",
     ],
-    answer: "Avaliaqäo em primeiro lugar do estado de consciéncia da vitima",
+    answer: "Na avaliaqäo em primeiro lugar do estado de consciéncia da vitima",
   },
 
   
@@ -1033,7 +1033,7 @@ const questions = [
   },
 
   {
-    question: "O sinal de mudanga de direqäo para a esquerda, do veiculo que segue å frente, pode indicar:",
+    question: "O sinal de mudanga de direqäo para a esquerda, pode indicar-me:",
      image: "/images/666.jpg",
     options: [
       "DiminuiGäo de velocidade.",
@@ -1053,6 +1053,890 @@ const questions = [
     answer: "Näo, devo aguardar que o veiculo termine a manobra.",
   },
 
+
+
+  // new add
+
+  {
+    question: "Qual a importância do tom de voz na comunicação?",
+    options: [
+      "Ajuda a transmitir a mensagem de forma clara.",
+      "Dificulta a compreensão da mensagem.",
+    ],
+    answer: "Ajuda a transmitir a mensagem de forma clara.",
+  },
+
+  {
+    question: "A velocidade máxima permitida para um determinado veículo pode depender de:",
+    options: [
+      "As condições atmosféricas.",
+      "A largura da via.",
+      "A sinalização vertical existente no local."
+    ],
+    answer: "As condições atmosféricas.",
+  },
+
+  {
+    question: "É proibido ultrapassar:",
+    options: [
+      "Em lombas ou cruzamentos sem visibilidade.",
+      "Quando o veículo é lento.",
+      "Em autoestradas"
+    ],
+    answer: "Em lombas ou cruzamentos sem visibilidade.",
+  },
+
+  {
+    question: "Na ultrapassagem a uma bicicleta, deve manter uma distância mínima lateral?",
+    options: [
+      "Sim, de 1,5 metros.",
+      "Sim, de 1 metro.",
+    ],
+    answer: "Sim, de 1,5 metros.",
+  },
+
+  {
+    question: "A sinalização existente obriga o motorista a seguir em frente?",
+    options: [
+      "Sim.",
+      "Não.",
+    ],
+    answer: "Não.",
+  },
+
+  {
+    question: "Se pretender ultrapassar o veículo que circula à minha frente, como devo efectuar a manobra?",
+     image: "/images/ex.jpg",
+    options: [
+      "Pelo lado direito.",
+      "Pelo lado esquerdo.",
+      "Posso ultrapassar pelo lado direito ou esquerdo, desde que sinalize a manobra."
+    ],
+    answer: "Pelo lado esquerdo.",
+  },
+
+  {
+    question: "Conduzo um automóvel ligeiro de passageiros dentro duma localidade. Qual a velocidade máxima legalmente permitida?",
+     image: "/images/ex1.jpg",
+    options: [
+      "60 Km/h.",
+      "50 km/h.",
+      "40 Km/h."
+    ],
+    answer: "50 km/h.",
+  },
+
+  {
+    question: "O que o motorista deve fazer ao sair de um caminho particular?",
+     image: "/images/ex2.jpg",
+    options: [
+      "Ceder a passagem a todos os veículos e peões na via pública.",
+      "Avançar sem ceder passagem.",
+    ],
+    answer: "Ceder a passagem a todos os veículos e peões na via pública.",
+  },
+
+  {
+    question: "Qual a velocidade máxima permitida a um automóvel ligeiro de tro de uma localidade?",
+    options: [
+      "50 km/h",
+      "60 km/h.",
+      "90Km/h."
+    ],
+    answer: "50 km/h.",
+  },
+
+  {
+    question: "Ao encontrar este sinal, o que devo fazer?",
+     image: "/images/ex3.jpg",
+    options: [
+      "Parar e só dar passagem aos automóveis ligeiros.",
+      "Parar e ceder a passagem a todos os veículos",
+      "Ceder a passagem aos veículos que se apresentem pela direita."
+    ],
+    answer: "Parar e ceder a passagem a todos os veículos ",
+  },
+
+   {
+    question: "Este sinal indica-me que o desvio que vou encontrar a 250 metros aplica-se:",
+    image: "/images/ex4.jpg",
+    options: [
+      "Aos veículos pesados com mais de 3,5 toneladas.",
+      "Aos veículos de mercadorias com mais de 12 toneladas.",
+      "Aos veículos com altura superior a 3,5 metros."
+    ],
+    answer: "Aos veículos com altura superior a 3,5 metros.",
+  },
+
+  {
+    question: "Pretendo ultrapassar o veículo que segue à minha frente. Devo:",
+    image: "/images/ex5.jpg",
+    options: [
+      "Aumentar a velocidade e realizar a manobra de imediato.",
+      "Aguardar que o condutor da frente realize a manobra.",
+      "Utilizar os sinais sonoros, para advertir o condutor da frente."
+    ],
+    answer: "Aguardar que o condutor da frente realize a manobra.",
+  },
+
+  {
+    question: "Perante o sinal de obrigação devo:",
+    image: "/images/ex6.jpg",
+    options: [
+      "Virar à esquerda.",
+      "Seguir em frente ou virar à direita.",
+      "Virar à esquerda ou inverter o sentido de marcha."
+    ],
+    answer: "Virar à esquerda.",
+  },
+
+  {
+    question: "Atendendo a que nenhum dos veículos que se encontra neste cruzamento pretende mudar de direcção, qual o veículo que passa em primeiro lugar?",
+    image: "/images/ex7.jpg",
+    options: [
+      "O veículo de cor preta.",
+      "O veículo cinzento.",
+      "O meu veículo."
+    ],
+    answer: "O meu veículo.",
+  },
+   
+  {
+    question: "Qual deve ser a ordem correcta de passagem nesta intersecção?",
+    image: "/images/ex8.jpg",
+    options: [
+      "O veículo pesado, o motociclo, o velocípede e por último o meu veículo.",
+      "O meu veículo, o motociclo, o veículo pesado e por último o velocípede.",
+      "Motociclo, veículo pesado, velocípede e por último o meu veículo."
+    ],
+    answer: "O veículo pesado, o motociclo, o velocípede e por último o meu veículo.",
+  },
+
+  {
+    question: "O sinal indica que vou transitar num local frequentado por:",
+    image: "/images/ex9.jpg",
+    options: [
+      "Idosos e crianças.",
+      "Pessoas portadoras de deficiência.",
+      "Idosos."
+    ],
+    answer: "Idosos.",
+  },
+
+  {
+    question: "Nesta situação se pretender ultrapassar o veículo da frente devo ter especial atenção:",
+    image: "/images/ex10.jpg",
+    options: [
+      "À velocidade a que circula o veículo da frente.",
+      "A largura da via.",
+      "A presença de peões na berma esquerda e esperar por melhor local para efectuar a manobra."
+    ],
+    answer: "A presença de peões na berma esquerda e esperar por melhor local para efectuar a manobra.",
+  },
+
+  {
+    question: "O sinal circular de fundo azul indica-me a velocidade:",
+     image: "/images/ex11.jpg",
+    options: [
+      "Máxima recomendada.",
+      "Mínima obrigatória.",
+      "Máxima permitida."
+    ],
+    answer: "Mínima obrigatória.",
+  },
+
+  {
+    question: "O sinal triangular de fundo branco indica-me que no próximo entroncamento após o sinal:",
+     image: "/images/ex12.jpg",
+    options: [
+      "Os condutores que se apresentem pela esquerda devem ceder-me a passagem.",
+      "Devo ceder a passagem aos condutores que se apresentem pela esquerda.",
+      "Fico proibido de mudar de direcção à esquerda."
+    ],
+    answer: "Os condutores que se apresentem pela esquerda devem ceder-me a passagem.",
+  },
+
+  {
+    question: "Ao realizar a manobra de ultrapassagem o condutor deve retomar a direita logo que:",
+     image: "/images/ex13.jpg",
+    options: [
+      "O condutor ultrapassado se aperceba da sua intenção.",
+      "A manobra possa ser concluída em segurança.",
+      "Se encontre a mais de 50 metros do veículo ultrapassado."
+    ],
+    answer: "A manobra possa ser concluída em segurança.",
+  },
+
+   {
+    question: "O que me deve levar a moderar a velocidade no local em que circulo?",
+     image: "/images/ex14.jpg",
+    options: [
+      "A diversidade de utentes de grande vulnerabilidade.",
+      "O traçado e características da via.",
+      "A possibilidade de ocorrência de condições atmosféricas adversas."
+    ],
+    answer: "A possibilidade de ocorrência de condições atmosféricas adversas.",
+  },
+
+  {
+    question: "Ao circular neste local devo:",
+     image: "/images/ex15.jpg",
+    options: [
+      "Moderar a velocidade e parar se necessário.",
+      "Moderar a velocidade e utilizar os sinais sonoros.",
+      "Aumentar um pouco a velocidade para não ter necessidade de parar."
+    ],
+    answer: "Moderar a velocidade e parar se necessário.",
+  },
+
+  {
+    question: "Como devo proceder ao entrar nesta rotunda?",
+     image: "/images/ex16.jpg",
+    options: [
+      "Tenho prioridade de passagem em relação aos veículos que circulam na rotunda.",
+      "Devo ceder a passagem aos veículos que circulam na rotunda.",
+    ],
+    answer: "Devo ceder a passagem aos veículos que circulam na rotunda.",
+  },
+
+  
+  {
+    question: "Pode ultrapassar o veículo à sua frente?",
+     image: "/images/ex17.jpg",
+    options: [
+      "Sim.",
+      "Não.",
+    ],
+    answer: "Não.",
+  },
+
+  {
+    question: "O motociclo que circula na rotunda deve:",
+     image: "/images/ex35.jpg",
+    options: [
+      "Ceder a passagem apenas aos veículos com motor que pretendam entrar na rotunda.",
+      "Avançar.",
+      "Ceder a passagem."
+    ],
+    answer: "Avançar.",
+  },
+
+  {
+    question: "O sinal de STOP indica-me que:",
+     image: "/images/ex36.jpg",
+    options: [
+      "Não sou obrigado a parar mas, se necessário, devo reduzir a velocidade e ceder a passagem a todos os veículos.",
+      "Sou obrigado a parar e ceder a passagem a todos os veículos que circulam na via que se aproxima.",
+      "Ceder a passagem a todos os veículos que circulam na via que se aproxima."
+    ],
+    answer: "Sou obrigado a parar e ceder a passagem a todos os veículos que circulam na via que se aproxima.",
+  },
+
+  {
+    question: "Como devo proceder nesta situação?",
+     image: "/images/ex37.jpg",
+    options: [
+      "Aguardar a passagem do outro veículo porque o cruzamento é possível no local em que me encontro.",
+      "Fazer sinais sonoros para que o outro condutor pare.",
+      "Avançar para tentar passar em simultâneo com o outro veículo."
+    ],
+    answer: "Aguardar a passagem do outro veículo porque o cruzamento é possível no local em que me encontro.",
+  },
+
+  {
+    question: "O que significa o sinal vertical?",
+     image: "/images/ex38.jpg",
+    options: [
+      "Pavimento escorregadio.",
+      "Projecção de gravilha.",
+      "Queda de pedras."
+    ],
+    answer: "Queda de pedras.",
+  },
+
+  {
+    question: "Posso ultrapassar pela direita este veículo de mercadorias?",
+     image: "/images/ex39.jpg",
+    options: [
+      "Sim, posso.",
+      "Não, a ultrapassagem pela direita é proibida.",
+    ],
+    answer: "Não, a ultrapassagem pela direita é proibida.",
+  },
+
+  {
+    question: "Nesta situação o condutor do veículo ultrapassado:",
+     image: "/images/ex40.jpg",
+    options: [
+      "Deve reduzir a velocidade.",
+      "Deve utilizar os sinais sonoros.",
+      "Não deve aumentar a velocidade."
+    ],
+    answer: "Não deve aumentar a velocidade.",
+  },
+
+  {
+    question: "O sinal indica-me que a via:",
+     image: "/images/ex41.jpg",
+    options: [
+      "Não tem saída.",
+      "Tem uma ponte móvel.",
+      "Termina num cais ou precipício."
+    ],
+    answer: "Termina num cais ou precipício.",
+  },
+
+  {
+    question: "O sinal de STOP indica-me que:",
+     image: "/images/ex42.jpg",
+    options: [
+      "Não sou obrigado a parar mas, se necessário, devo reduzir a velocidade e ceder a passagem a todos os veículos.",
+      "Sou obrigado a parar e ceder a passagem a todos os veículos que circulam na via em que se aproxima.",
+      "Ceder a passagem a todos os veículos que circulam na via que se aproxima."
+    ],
+    answer: "Sou obrigado a parar e ceder a passagem a todos os veículos que circulam na via em que se aproxima.",
+  },
+
+  {
+    question: "Qual a indicação que este sinal dá aos condutores?",
+     image: "/images/ex43.jpg",
+    options: [
+      "Proximidade de um heliporto.",
+      "A existência de um hospital.",
+      "A existência de um posto de primeiros socorros."
+    ],
+    answer: "A existência de um hospital.",
+  },
+
+  {
+    question: "O sinal de perigo indica:",
+     image: "/images/ex44.jpg",
+    options: [
+      "Congestão rodoviária",
+      "Obstáculos ocasionais na via pública",
+      "Via obstruída"
+    ],
+    answer: "Obstáculos ocasionais na via pública",
+  },
+
+  {
+    question: "Nesta situação o condutor do veículo ultrapassado:",
+     image: "/images/ex45.jpg",
+    options: [
+      "Deve reduzir a velocidade.",
+      "Deve utilizar os sinais sonoros.",
+      "Não deve aumentar a velocidade."
+    ],
+    answer: "Não deve aumentar a velocidade.",
+  },
+
+  {
+    question: "Face ao perigo anunciado pelo sinal vertical, no local em que me encontro devo circular:",
+     image: "/images/ex46.jpg",
+    options: [
+      "Junto ao eixo da faixa de rodagem.",
+      "Utilizando as luzes de perigo.",
+      "A velocidade especialmente moderada."
+    ],
+    answer: "A velocidade especialmente moderada.",
+  },
+
+  {
+    question: "Nesta passagem estreita quem deve recuar para possibilitar o cruzamento dos veículos?",
+     image: "/images/ex47.jpg",
+    options: [
+      "Eu.",
+      "O outro condutor, porque chegou primeiro ao estreitamento da via.",
+      "O outro condutor, porque vem a descida."
+    ],
+    answer: "O outro condutor, porque vem a descida.",
+  },
+
+  {
+    question: "Devo ter especial atenção para regular a velocidade a que circulo no que se refere:",
+     image: "/images/ex48.jpg",
+    options: [
+      "À largura da via e a distância que me separa dos veículos à minha retaguarda.",
+      "A cilindrada do veículo que conduzo.",
+      "À intensidade do trânsito e às características da via."
+    ],
+    answer: "À intensidade do trânsito e às características da via.",
+  },
+
+  {
+    question: "Como devo proceder perante o sinal de obrigação?",
+     image: "/images/ex49.jpg",
+    options: [
+      "Ceder a passagem aos veículos da direita.",
+      "Contornar a placa ou obstáculo pelo lado indicado pela seta.",
+      "Circular junto ao eixo da faixa de rodagem."
+    ],
+    answer: "Contornar a placa ou obstáculo pelo lado indicado pela seta.",
+  },
+
+  {
+    question: "A distância indicada no sinal de aproximação de saída é relativa:",
+     image: "/images/ex50.jpg",
+    options: [
+      "Ao início da próxima localidade.",
+      "Ao início da via de abrandamento ou de saída.",
+      "Ao próximo sinal de indicação de saída."
+    ],
+    answer: "Ao início da via de abrandamento ou de saída.",
+  },
+
+  {
+    question: "O sinal vertical indica aos condutores a proximidade de um troço de via:",
+     image: "/images/ex51.jpg",
+    options: [
+      "Com descida perigosa em que existe o risco de despiste.",
+      "Em que o pavimento pode tornar-se escorregadio.",
+      "Onde a circulação se encontra obstruída por veículos."
+    ],
+    answer: "Em que o pavimento pode tornar-se escorregadio.",
+  },
+
+  {
+    question: "O que significa o sinal vertical?",
+     image: "/images/ex52.jpg",
+    options: [
+      "Alargamento da via de trânsito mais à direita.",
+      "Escapatória.",
+      "Via obstruída."
+    ],
+    answer: "Escapatória.",
+  },
+
+  {
+    question: "Para contornar o veículo e o peão em segurança, o que devo fazer?",
+     image: "/images/ex53.jpg",
+    options: [
+      "Devo estar especialmente atento a qualquer reacção imprevisível por parte do peão.",
+      "Devo aumentar a velocidade mantendo uma pequena distância lateral.",
+      "Devo buzinar, manter a velocidade e continuar a marcha."
+    ],
+    answer: "Devo estar especialmente atento a qualquer reacção imprevisível por parte do peão.",
+  },
+
+  {
+    question: "O que devo fazer nesta situação, atendendo a que circulo numa auto-estrada:",
+     image: "/images/ex54.jpg",
+    options: [
+      "Parar obrigatoriamente para ceder a passagem à ambulância.",
+      "Aumentar a velocidade, porque não é permitido ceder a passagem às ambulâncias.",
+      "Facilitar a entrada da ambulância desde que não ponha em perigo outros utentes."
+    ],
+    answer: "Facilitar a entrada da ambulância desde que não ponha em perigo outros utentes.",
+  },
+
+  {
+    question: "O sinal vertical significa:",
+     image: "/images/ex55.jpg",
+    options: [
+      "Proibição de transitar a uma distância inferior a 70 metros do veículo da frente.",
+      "Intensidade de trânsito proibindo os veículos de transitar a uma distância superior a 70 metros uns dos outros.",
+      "Proibição de ultrapassar numa extensão de 70 metros."
+    ],
+    answer: "Proibição de transitar a uma distância inferior a 70 metros do veículo da frente.",
+  },
+
+  {
+    question: "Perante o sinal de obrigação devo:",
+     image: "/images/ex56.jpg",
+    options: [
+      "Ceder passagem aos veículos que venham da direita.",
+      "Contornar a placa ou obstáculo.",
+      "Mudar de direcção à direita."
+    ],
+    answer: "Contornar a placa ou obstáculo.",
+  },
+
+  {
+    question: "Neste local a velocidade máxima legalmente permitida é de:",
+     image: "/images/ex57.jpg",
+    options: [
+      "50 km/h.",
+      "90 Km/h.",
+      "100 Km/h."
+    ],
+    answer: "90 Km/h.",
+  },
+
+  {
+    question: "Aumentando a velocidade, a distância de paragem:",
+    options: [
+      "Diminui.",
+      "Aumenta.",
+      "Não sofre alteração."
+    ],
+    answer: "Aumenta.",
+  },
+
+  {
+    question: "O sinal vertical significa:",
+     image: "/images/ex58.jpg",
+    options: [
+      "Proibição de transitar a uma distância inferior a 70 metros do veículo da frente.",
+      "Intensidade de trânsito proibindo os veículos de transitar a uma distância superior a 70 metros uns dos outros.",
+      "Via obstruída.",
+      "Proibição de ultrapassar numa extensão de 70 metros."
+    ],
+    answer: "Proibição de transitar a uma distância inferior a 70 metros do veículo da frente.",
+  },
+
+  {
+    question: "Quando a visibilidade é menor, a velocidade, deve ser:",
+     image: "/images/ex59.jpg",
+    options: [
+      "Maior.",
+      "Adaptada apenas às características do veículo.",
+      "Menor e adaptada às características do meio envolvente."
+    ],
+    answer: "Menor e adaptada às características do meio envolvente.",
+  },
+
+  
+  {
+    question: "Perante o sinal existente na via de trânsito, fico a saber:",
+     image: "/images/ex60.jpg",
+    options: [
+      "Maior.",
+      "Que faltam 2000 metros para terminar a via.",
+      "A distância até às localidades descritas no sinal.",
+      "A distância até à saída mais próxima."
+    ],
+    answer: "A distância até às localidades descritas no sinal.",
+  },
+
+  
+  {
+    question: "Perante o sinal existente na via de trânsito, fico a saber:",
+     image: "/images/ex61.jpg",
+    options: [
+      "Que faltam 2000 metros para terminar a via.",
+      "A distância até às localidades descritas no sinal.",
+      "A distância até à saída mais próxima."
+    ],
+    answer: "A distância até às localidades descritas no sinal.",
+  },
+
+  
+  {
+    question: "Nesta situação, em qual dos casos se pode considerar que circulo a velocidade excessiva?",
+     image: "/images/ex62.jpg",
+    options: [
+      "Quando atingir uma velocidade próxima dos 90 km/h.",
+      "Quando não conseguir parar o veículo no espaço livre e visível à minha frente.",
+      "Quando não conseguir avistar a largura da faixa de rodagem ao longo de, pelo menos, 50 metros."
+    ],
+    answer: "Quando não conseguir parar o veículo no espaço livre e visível à minha frente.",
+  },
+
+  
+  {
+    question: "Nesta situação em que o piso apresenta fraca aderência, devo:",
+     image: "/images/ex63.jpg",
+    options: [
+      "Moderar a velocidade, porque nestas condições a distância de travagem diminui.",
+      "Moderar a velocidade, porque nestas condições a distância de travagem aumenta.",
+      "Manter a velocidade, porque nestas condições a distância de paragem diminui."
+    ],
+    answer: "Moderar a velocidade, porque nestas condições a distância de travagem aumenta.",
+  },
+
+  
+  {
+    question: "O sinal que se encontra na via indica-me:",
+     image: "/images/ex64.jpg",
+    options: [
+      "Proximidade de uma curva perigosa à esquerda.",
+      "Entroncamento com via sem prioridade.",
+      "Entroncamento com via com prioridade."
+    ],
+    answer: "Proximidade de uma curva perigosa à esquerda.",
+  },
+
+  
+  {
+    question: "Perante este sinal que precauções devo tomar?",
+     image: "/images/ex65.jpg",
+    options: [
+      "Parar imediatamente.",
+      "Avançar rapidamente.",
+      "Reduzir a velocidade."
+    ],
+    answer: "Reduzir a velocidade.",
+  },
+
+  
+  {
+    question: "Pretendo seguir em frente e o condutor do veículo de tracção animal vai mudar de direcção à esquerda. O que devo fazer?",
+     image: "/images/ex66.jpg",
+    options: [
+      "Devo aguardar que o outro condutor termine a manobra, porque não posso ultrapassar pela direita.",
+      "Devo ultrapassar o outro condutor pela direita, porque tenho espaço livre.",
+      "Devo utilizar os sinais sonoros, para que o outro condutor se aperceba da minha presença e aumente a velocidade."
+    ],
+    answer: "Devo aguardar que o outro condutor termine a manobra, porque não posso ultrapassar pela direita.",
+  },
+
+  {
+    question: "Nesta situação devo estar especialmente atento:",
+     image: "/images/ex67.jpg",
+    options: [
+      "Ao espelho reflector interior.",
+      "À velocidade do veículo que me ultrapassa.",
+      "À manobra que o veículo à retaguarda está a iniciar."
+    ],
+    answer: "À manobra que o veículo à retaguarda está a iniciar.",
+  },
+
+  {
+    question: "Nesta situação, qual o motivo que deve levar o motociclista a moderar a velocidade?",
+     image: "/images/ex68.jpg",
+    options: [
+      "O traçado e características da via.",
+      "As condições atmosféricas.",
+      "As deficientes condições de aderência do pavimento."
+    ],
+    answer: "O traçado e características da via.",
+  },
+
+  {
+    question: "O sinal de perigo alerta-me para a possibilidade de encontrar:",
+     image: "/images/ex69.jpg",
+    options: [
+      "Uma escola.",
+      "Pista obrigatória para peões.",
+      "Peões a atravessar a faixa de rodagem.   "
+    ],
+    answer: "Peões a atravessar a faixa de rodagem.   ",
+  },
+
+  {
+    question: "Pretendo seguir em frente e o condutor do veículo de tracção animal vai mudar de direcção à esquerda. O que devo fazer?",
+     image: "/images/ex70.jpg",
+    options: [
+      "Devo aguardar que o outro condutor termine a manobra, porque não posso ultrapassar pela direita.",
+      "Devo ultrapassar o outro condutor pela direita, porque tenho espaço livre.",
+      "Devo utilizar os sinais sonoros, para que o outro condutor se aperceba da minha presença."
+    ],
+    answer: "Devo aguardar que o outro condutor termine a manobra, porque não posso ultrapassar pela direita.",
+  },
+
+
+
+
+  {
+    question: "Uma pessoa está caminhando por uma estrada. As redondezas estão limpas, verdes e bem planejadas.",
+     image: "/images/ex18.jpg",
+    options: [
+      "A pessoa está aproveitando um dia bonito em uma cidade limpa.",
+      "A pessoa está perdida e procurando algo.",
+      "A pessoa está correndo porque está atrasada."
+    ],
+    answer: "A pessoa está aproveitando um dia bonito em uma cidade limpa.",
+  },
+
+  {
+    question: "Posso ultrapassar o veículo que circula à minha frente?",
+     image: "/images/ex19.jpg",
+    options: [
+      "Sim, a manobra é permitida.",
+      "Não, devo aguardar que termine a manobra.",
+    ],
+    answer: "Não, devo aguardar que termine a manobra.",
+  },
+
+  {
+    question: "Nesta situação, a ultrapassagem pela direita é permitida?",
+     image: "/images/ex20.jpg",
+    options: [
+      "Sim, se o condutor do veículo de tracção animal mudar de direcção à esquerda.",
+      "Sim, independentemente do trajecto a seguir pelo condutor de tracção animal.",
+      "Não, nunca é permitido ultrapassar nas intersecções."
+    ],
+    answer: "Sim, se o condutor do veículo de tracção animal mudar de direcção à esquerda.",
+  },
+
+  {
+    question: "Em caso de acidente com a sua viatura, qual o procedimento que não deve ser adoptado:",
+    options: [
+      "Manter a calma",
+      "Avaliar a segurança do local",
+      "Efectuar uma rápida avaliação da vítima",
+      "Abandonar o local"
+    ],
+    answer: "Abandonar o local",
+  },
+
+  {
+    question: "O sinal vertical de forma triangular é utilizado para avisar os condutores:",
+     image: "/images/ex21.jpg",
+    options: [
+      "Da existência de vários perigos.",
+      "De piso escorregadio.",
+      "De elevado volume de trânsito.",
+      "De que a via está obstruída por veículos acidentados."
+    ],
+    answer: "De elevado volume de trânsito.",
+  },
+
+  {
+    question: "Qual deve ser o comportamento do veículo que está a ser ultrapassado?",
+     image: "/images/ex22.jpg",
+    options: [
+      "Parar.",
+      "Manter a velocidade.",
+      "Diminuir a velocidade."
+    ],
+    answer: "Manter a velocidade.",
+  },
+
+  {
+    question: "Os veículos, quando transitam em missão urgente de socorro, podem:",
+     image: "/images/ex23.jpg",
+    options: [
+      "Exceder os limites de velocidade quando a situação o exigir.",
+      "Deixar de parar perante a luz vermelha dos sinais luminosos.",
+      "Não parar perante um sinal 'STOP'."
+    ],
+    answer: "Exceder os limites de velocidade quando a situação o exigir.",
+  },
+
+  {
+    question: "Qual deve ser o último condutor a passar?",
+     image: "/images/ex24.jpg",
+    options: [
+      "O que está à minha frente.",
+      "O do veículo de tracção animal..",
+      "O da esquerda.",
+      "Eu"
+    ],
+    answer: "Eu",
+  },
+
+  {
+    question: "Perante este sinal vertical devo ter a preocupação de adaptar a velocidade de circulação:",
+     image: "/images/ex25.jpg",
+    options: [
+      "Às condições ambientais adversas.",
+      "Às condições de aderência do piso.",
+      "À inclinação da via.",
+      "Às condições de visibilidade."
+    ],
+    answer: "À inclinação da via.",
+  },
+
+  {
+    question: "Qualquer veículo que saia de uma passagem de nível deve:",
+     image: "/images/ex26.jpg",
+    options: [
+      "Passar antes dos outros.",
+      "Deixar os outros passarem primeiro.",
+      "Parar em cima da passagem de nível."
+    ],
+    answer: "Deixar os outros passarem primeiro.",
+  },
+
+  {
+    question: "Perante este sinal, podem realizar a manobra de ultrapassagem:",
+     image: "/images/ex27.jpg",
+    options: [
+      "Os motociclos.",
+      "Só os automóveis pesados.",
+      "Todos os veículos, excepto os motociclos e ciclomotores."
+    ],
+    answer: "Todos os veículos, excepto os motociclos e ciclomotores.",
+  },
+
+  {
+    question: "O automóvel branco que circula em sentido contrário ao meu segue em frente. Qual é a ordem de passagem no entroncamento?",
+     image: "/images/ex28.jpg",
+    options: [
+      "O meu, o da direita e o branco.",
+      "O da direita, o automóvel branco e o meu.",
+      "O automóvel branco, o da direita e o meu."
+    ],
+    answer: "O automóvel branco, o da direita e o meu.",
+  },
+
+  {
+    question: "Estou imobilizado à entrada do cruzamento, quando devo avançar?",
+     image: "/images/ex29.jpg",
+    options: [
+      "Antes do automóvel pesado.",
+      "Em primeiro lugar.",
+      "Depois do automóvel ligeiro."
+    ],
+    answer: "Depois do automóvel ligeiro.",
+  },
+
+  {
+    question: "Neste momento pretendo ultrapassar o veículo que circula à minha frente. Devo:",
+     image: "/images/ex30.jpg",
+    options: [
+      "Iniciar a manobra, desde que sinalize a minha intenção.",
+      "Aguardar por um momento adequado.",
+      "Utilizar os sinais sonoros para que todos se apercebam da minha intenção e me cedam a passagem."
+    ],
+    answer: "Aguardar por um momento adequado.",
+  },
+
+  {
+    question: "Quando deve avançar o verde, sabendo que se encontra perante o sinal de STOP?",
+     image: "/images/ex31.jpg",
+    options: [
+      "Em primeiro lugar se pretende mudar de direcção à esquerda.",
+      "Simultaneamente com o meu veículo, porque ambos seguimos em frente.",
+      "Em último lugar."
+    ],
+    answer: "Em último lugar.",
+  },
+
+  {
+    question: "O sinal vertical indica-me trânsito proibido a:",
+    options: [
+      "Automóveis de mercadorias e veículos de tracção animal.",
+      "Automóveis de mercadorias e veículos a motor com reboque.",
+      "Veículos com reboque."
+    ],
+    answer: "Automóveis de mercadorias e veículos a motor com reboque.",
+  },
+
+  {
+    question: "Sou advertido(a) para a existência de um perigo que...",
+    image: "/images/ex32.jpg",
+    options: [
+      "Se encontra a 1,45 km.",
+      "Irá manter-se numa extensão de 1,3 km.",
+      "Tem início dentro de 1,3 km."
+    ],
+    answer: "Irá manter-se numa extensão de 1,3 km.",
+  },
+
+  {
+    question: "Nesta situação, se pretender ultrapassar o veículo que circula à minha frente devo:",
+    image: "/images/ex33.jpg",
+    options: [
+      "Certificar-me que posso retomar a direita sem perigo para aqueles que aí transitam.",
+      "Efectuar a manobra pelo lado direito da faixa de rodagem.",
+      "Manter uma distância de segurança em relação ao veículo da frente não inferior a 50 metros."
+    ],
+    answer: "Certificar-me que posso retomar a direita sem perigo para aqueles que aí transitam.",
+  },
+
+  {
+    question: "Perante os sinais, como devo proceder?",
+    image: "/images/ex34.jpg",
+    options: [
+      "Acelerar e buzinar para assinalar a presença do veículo.",
+      "Ligar o indicador luminoso de mudança de direcção à esquerda.",
+      "Moderar a velocidade.",
+      "Circular a mais de 50 Km/h."
+    ],
+    answer: "Moderar a velocidade.",
+  },
    
 
 ];
