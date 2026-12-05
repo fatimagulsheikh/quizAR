@@ -1139,7 +1139,7 @@ const questions = [
   {
     question: "Qual a velocidade máxima permitida a um automóvel ligeiro de tro de uma localidade?",
     options: [
-      "50 km/h",
+      "50 km/h.",
       "60 km/h.",
       "90Km/h."
     ],
@@ -1151,10 +1151,10 @@ const questions = [
      image: "/images/ex3.jpg",
     options: [
       "Parar e só dar passagem aos automóveis ligeiros.",
-      "Parar e ceder a passagem a todos os veículos",
+      "Parar e ceder a passagem a todos os veículos.",
       "Ceder a passagem aos veículos que se apresentem pela direita."
     ],
-    answer: "Parar e ceder a passagem a todos os veículos ",
+    answer: "Parar e ceder a passagem a todos os veículos.",
   },
 
    {
@@ -1251,7 +1251,7 @@ const questions = [
     options: [
       "Os condutores que se apresentem pela esquerda devem ceder-me a passagem.",
       "Devo ceder a passagem aos condutores que se apresentem pela esquerda.",
-      "Fico proibido de mudar de direcção à esquerda."
+      "Fico proibido de mudar de direcção à esquerda.",
     ],
     answer: "Os condutores que se apresentem pela esquerda devem ceder-me a passagem.",
   },

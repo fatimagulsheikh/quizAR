@@ -13,34 +13,33 @@ function App() {
      PASSWORD
   ========================= */
 
-  const CORRECT_PASSWORD = "1122";
+  const CORRECT_PASSWORD = "7799";
 
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [password, setPassword] = useState("");
   const [passwordError, setPasswordError] = useState("");
 
   /* =========================
-     DIVIDE QUESTIONS
-     30 QUESTIONS PER QUIZ
-  ========================= */
+   DIVIDE QUESTIONS
+   30 QUESTIONS PER QUIZ
+========================= */
 
-  const QUESTIONS_PER_TEST = 30;
+const QUESTIONS_PER_TEST = 30;
 
-  // Automatically create quizzes of 30 questions each.
-  // For 182 questions, this creates 7 quizzes:
-  // Quiz 1-6: 30 questions each, Quiz 7: 2 questions.
-  const TOTAL_QUESTIONS = questions.length;
+// Total questions automatically counted
+const TOTAL_QUESTIONS = questions.length;
 
-  const tests = Array.from(
-    { length: Math.ceil(TOTAL_QUESTIONS / QUESTIONS_PER_TEST) },
-    (_, index) =>
-      questions.slice(
-        index * QUESTIONS_PER_TEST,
-        (index + 1) * QUESTIONS_PER_TEST
-      )
-  );
+// Automatically divide questions into quizzes
+const tests = Array.from(
+  { length: Math.ceil(TOTAL_QUESTIONS / QUESTIONS_PER_TEST) },
+  (_, index) =>
+    questions.slice(
+      index * QUESTIONS_PER_TEST,
+      (index + 1) * QUESTIONS_PER_TEST
+    )
+);
 
-  const TOTAL_TESTS = tests.length;
+const TOTAL_TESTS = tests.length;
 
   /* =========================
      STATES
